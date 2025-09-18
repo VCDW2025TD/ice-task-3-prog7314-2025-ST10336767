@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "81802242751",
+    "project_id": "memestreamapp-8436d",
+    "storage_bucket": "memestreamapp-8436d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:81802242751:android:12635997845c976c17740a",
+        "android_client_info": {
+          "package_name": "com.example.memestreamapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmoXL-WfRpRAYnLeRgOj5Am2jTb6yVyv0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
